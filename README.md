@@ -46,6 +46,8 @@ _Others I picked up as a beginner:_
 
 - **GoMe Nihongo** [[Website](https://gomenihongo.com/en/) // [Google Play Store](https://play.google.com/store/apps/details?id=com.gomenihongo.app) // [App Store](https://apps.apple.com/app/id6811334218)] - a JLPT N5-N1 Japanese learning app with spaced-repetition (SRS) vocabulary, kanji decomposition, grammar, reading, and listening in 5 interface languages (English, Vietnamese, Indonesian, Thai, and Burmese). Free to download, with optional in-app purchases. The website also includes free, no-sign-in browser tools: an interactive [Kanji Atlas](https://gomenihongo.com/en/dictionary/kanji-map/) (214 radicals and 2,300+ kanji), a [Kana chart with stroke order](https://gomenihongo.com/en/kana/), and a [60-second Kanji Reading Challenge](https://gomenihongo.com/en/practice-tests/speed-challenge/).
 
+- **JLPT Academy** [[Website](https://jlpt.academy/) // [Google Play Store](https://play.google.com/store/apps/details?id=de.bognermaerkl.jlpt) // [App Store](https://apps.apple.com/app/id6756184723)] - JLPT practice for N5 to N1: vocabulary, kanji, grammar and reading questions modeled on the real exam, listening for N5 and N4, and timed mock exams for every level. Vocabulary, grammar and reading questions come with explanations, and over 500 grammar points have their own lessons. English, German and Indonesian interface. Free to download, with an optional Premium subscription. The website also has free guides to [JLPT 2027 dates and registration](https://jlpt.academy/jlpt-2027/).
+
 #### Other apps:
 
 - [WaniKani](https://www.wanikani.com/) to learn kanji.
