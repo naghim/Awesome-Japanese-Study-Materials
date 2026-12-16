@@ -145,6 +145,7 @@ Writing and usage exercises to reinforce vocabulary, hiragana, katakana and kanj
 - [**Kana no Michi**](https://app.kananomichi.app) - Hiragana and katakana drills in the browser, no sign-in: five kana at a time with a memory hook and audio for each, daily spaced-repetition review, and lookalike pairs drilled side by side. Hiragana is free, katakana and the extra modes are a one-time unlock. Also on iOS and Android, with a [hiragana chart](https://kananomichi.app/hiragana-chart) and a page per kana with stroke order on the site.
 - [**Hiragana Drill**](https://hiraganadrill.site/) - Watch, hear, draw and print: every kana has animated stroke order, audio and a memory hook, you draw it on screen traced or from memory, and quizzes bring back the ones you miss. Pick any rows and print tracing sheets with numbered strokes (A4 or US Letter), or grab the 46-kana PDFs. No sign-in for practice. The [English-to-katakana converter](https://hiraganadrill.site/english-to-katakana) checks 17,300 names and about 25,000 dictionary words before guessing.
 - [**KanaOrbit**](https://kanaorbit.com/) - Hiragana and katakana gojūon chart with native audio. Practice accepts Hepburn and Kunrei-shiki. No account; progress stays in the browser.
+- [**cv.cm Kana Quiz**](https://cv.cm/en/kana-quiz/) - Free hiragana and katakana quiz in the browser, no sign-in: pick the rows (basic, dakuten and contracted sounds, 208 kana in all), type the romaji or choose from four answers, and get a list of the kana you missed. Hepburn and Kunrei spellings both count.
 
 ### Reading 📖
 
