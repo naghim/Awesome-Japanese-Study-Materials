@@ -183,6 +183,7 @@ Writing and usage exercises to reinforce vocabulary, hiragana, katakana and kanj
 
 - JLPT Sensei's free practice test with audio: [https://jlptsensei.com/downloads/jlpt-n5-practice-test/](https://jlptsensei.com/downloads/jlpt-n5-practice-test/)
 - [**ExamSim**](https://examsim.org/en/jlpt-n5-practice-test) - free full-length N5 mock exams with timed sections and scoring (free account required). The [quick-response listening drill](https://examsim.org/en/blog/jlpt-n5-listening-quick-response-practice) has three questions with audio, transcripts, and an answer key and is free to use without an account.
+- [**Daruma JLPT N5 practice test**](https://jlptdaruma.app/jlpt-n5-practice-test) - free full N5 mock exam in the browser (64 questions, listening audio, score out of 180 with the pass marks). No sign-up.
 
 ## Other Fun Stuff
 
