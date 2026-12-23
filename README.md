@@ -173,6 +173,7 @@ Writing and usage exercises to reinforce vocabulary, hiragana, katakana and kanj
 - [NHK Easy Japanese](https://www3.nhk.or.jp/nhkworld/lesson/en/) - free 48-lesson beginner course from NHK WORLD-JAPAN with audio, video and downloadable textbook; available in 18 languages.
 - [Nihongo con Teppei](https://nihongoconteppei.com/) - popular beginner-friendly podcast in slow, simple Japanese, with hundreds of short episodes for daily listening practice.
 - [Comprehensible Japanese](https://cijapanese.com/) - free comprehensible-input videos in graded levels of easy Japanese, with subtitles and transcripts.
+- [Lingrove beginner listening](https://lingrove-app.com/play?lang=en&course=ja&next=ja-first&utm_source=github_japanese_study&utm_medium=referral&utm_campaign=beginner_listening&utm_content=readme_listening) - Listen to a short Japanese question, choose its meaning, and get feedback in English. The linked activity is free without an account.
 
 ## Free tests 📖
 
